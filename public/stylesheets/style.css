@@ -1,8 +1,66 @@
 body {
   padding: 50px;
   font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  background-color: azure;
 }
 
+/*
 a {
-  color: #00B7FF;
+  color: #00B7FF; // consider changing or removing this color for footer links 
+} */
+
+ul {
+  list-style-type: none;
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  text-align: center;
+  padding: 15px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: lightblue;
+}
+
+.nav {
+  background-color: cadetblue;
+}
+
+header p {
+  vertical-align: middle;
+}
+
+.reservation {
+  text-align: center;
+}
+
+.section {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.card {
+  padding: 10px;
+}
+
+.promotions {
+  padding: 10px;
+}
+
+.help {
+  padding: 10px;
+}
+
+.card img {
+  height: 200px;
+  width: 200px;
 }

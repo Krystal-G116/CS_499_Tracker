@@ -1,0 +1,19 @@
+extends layout
+
+block content
+  h1= title
+  p Welcome to #{title}
+  //- should be a button
+  .reservation
+    p Make a Reservation 
+  .section 
+    .available 
+      .card
+        img(src = 'images/car_1.jpg' alt = 'Retro One') 
+        //- https://commons.wikimedia.org/wiki/File:%C5%A0koda_Octavia_Combi_(1969).jpg#/media/File:%C5%A0koda_Octavia_Combi_(1969).jpg
+        .card_info
+          p Available Vehicles 
+    .promotions 
+      p Promotions 
+    .help 
+      p Help Sidebar
