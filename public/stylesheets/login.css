@@ -33,7 +33,7 @@ label {
 }
 
 input[type=text] {
-    float: right;
+    flex-wrap: row;
     vertical-align: middle;
 }
 

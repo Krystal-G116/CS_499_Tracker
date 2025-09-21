@@ -1,5 +1,24 @@
 .reservation {
+  background-color: green;
+  width: 50%;
+  height: 50px;
+  justify-self: center;
+  color: lightgrey;
+  border-radius: 2px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.reservation_label {
   text-align: center;
+  position: absolute;
+  justify-self: center;
+}
+
+.search_params {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 1s ease;
 }
 
 .section {
