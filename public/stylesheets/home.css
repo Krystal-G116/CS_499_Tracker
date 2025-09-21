@@ -1,0 +1,57 @@
+.reservation {
+  text-align: center;
+}
+
+.section {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px;
+}
+
+.card {
+  box-shadow: 0 3px 6px 0 rgb(0, 0, 0, 0.2);
+  border-radius: 5px;
+  height: 200px;
+  width: 150px;
+  overflow: hidden;
+  transition: 0.5s;
+}
+
+.card_info {
+  padding-top: 1px;
+  text-align: center;
+  height: 100%;
+  background-color: white;
+  transition: transform 1s ease;
+}
+
+.card_details {
+  opacity: 0;
+  transition: 0.2s;
+}
+
+.card:hover .card_info {
+  transform: translateY(-155px);
+}
+
+.card:hover .card_details {
+  opacity: 1;
+}
+
+.card:hover {
+  box-shadow: 0 6px 12px 0 rgb(0, 0, 0, 0.2);
+}
+
+.promotions {
+  padding: 10px;
+}
+
+.help {
+  padding: 10px;
+}
+
+.card img {
+  height: 150px;
+  width: 100%;
+  border-radius: 5px 5px 0 0;
+}

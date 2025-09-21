@@ -1,8 +1,19 @@
 extends layout
 
+append head 
+  link(rel='stylesheet', href='/stylesheets/login.css')
+
 block content
   h1= title 
-  p Username 
-  p Password 
-  p Create new Account 
-  p Forgot Password
+  form(action="")  
+    .username_input
+      label(for='user') Username
+      input(type="text", id= 'user', name="username", placeholder="Enter Username") 
+    .password_input
+      label Password
+      input(type="text", name="password", placeholder="Enter Password")
+    .submit_buttons 
+      input(type="button", id='login', value="Login")
+      input(type="button", id='new_user', value="Create New Account") 
+    .forgot_link
+      a Forgot Password

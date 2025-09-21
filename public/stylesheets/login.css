@@ -1,0 +1,43 @@
+form {
+    justify-self: center;
+    justify-content: center;
+    margin: 5% 0 5% 0;
+    width: 50%;
+}
+
+.username_input {
+    padding: 5%;
+    justify-self: center;
+    width: 55%;
+}
+
+.password_input {
+    padding: 0 5% 5% 5%;
+    justify-self: center;
+    width: 55%;
+}
+
+.submit_buttons {
+    justify-self: center;
+}
+
+input[type=button] {
+    display: block;
+    justify-self: center;
+    margin-block: 10%;
+}
+
+label {
+    font-size: 15px;
+    padding: 2%;
+}
+
+input[type=text] {
+    float: right;
+    vertical-align: middle;
+}
+
+.forgot_link {
+    text-decoration: underline;
+    justify-self: center;
+}
