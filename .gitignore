@@ -68,3 +68,6 @@ typings/
 !.vscode/launch.json 
 !.vscode/extensions.json 
 *.code-workspace 
+
+# CSV used to seed data
+used_car_data_trimmed.csv

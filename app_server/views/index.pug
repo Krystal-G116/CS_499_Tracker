@@ -2,6 +2,7 @@ extends layout
 
 append head
   link(rel='stylesheet', href='/stylesheets/home.css')
+  script(src='/javascripts/home_scripts.js')
 
 block content
   h1= title
@@ -9,12 +10,11 @@ block content
   //- should be a button
   
   .reservation
-    .reservation_label
-      h3 Make a Reservation 
-      .search_params 
-        p Search items 
-        p Search items 
-        p Search items
+    button(type= 'button', onclick='showParams()') Make a Reservation
+    .search_params 
+      p Search items 
+      p Search items 
+      p Search items
   .section 
     .available 
       .card
