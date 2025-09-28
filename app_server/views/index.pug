@@ -8,24 +8,31 @@ block content
   h1= title
   p Welcome to #{title}
   //- should be a button
-  
   .reservation
     button(type= 'button', onclick='showParams()') Make a Reservation
     .search_params 
-      p Search items 
-      p Search items 
-      p Search items
+      p Starting Zip - numbers only
+      p Starting Date - bring up calendar
+      p Vehicle Models 
+      ul 
+        each modelName in data
+          label(for= modelName) #{modelName}
+          input(type= 'checkbox', id= modelName)
+      //- make, model, type, seats
+      button(type= 'button') Search
   .section 
     .available 
-      .card
-        img(src = 'images/car_1.jpg' alt = 'Retro One') 
-        //- https://commons.wikimedia.org/wiki/File:%C5%A0koda_Octavia_Combi_(1969).jpg#/media/File:%C5%A0koda_Octavia_Combi_(1969).jpg
-        .card_info
-          p Available Vehicles 
-          .card_details 
-            p Vehicle Information
-            p Seats and luggage 
-            p Style
+      each car in entries
+        .card
+          //- img(src= car.img)
+          img(src = 'images/car_1.jpg' alt = 'Retro One') 
+          //- https://commons.wikimedia.org/wiki/File:%C5%A0koda_Octavia_Combi_(1969).jpg#/media/File:%C5%A0koda_Octavia_Combi_(1969).jpg
+          .card_info
+            p #{car.year} #{car.make} #{car.model}
+            .card_details 
+              p Vehicle Information
+              p Seats and luggage 
+              p Style
     .promotions 
       p Promotions 
     .help 
