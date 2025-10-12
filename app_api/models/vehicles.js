@@ -28,7 +28,7 @@ const vehicleSchema = new mongoose.Schema({
     model : { type: String, required: true },
     year : { type: Number, required: true},
     vehicleType : { type: String, required: true, index: true},
-    seats: { type: Number },
+    seats: { type: String },
     avgMpg : { type: Number }, // calculated
     img : { type: String },
     mileage : { type: Number, required: true },

@@ -14,7 +14,7 @@ block content
       p Starting Zip - numbers only
       p Starting Date - bring up calendar
       p Vehicle Models 
-      ul 
+      //- ul 
         each modelName in data
           label(for= modelName) #{modelName}
           input(type= 'checkbox', id= modelName)
@@ -22,7 +22,8 @@ block content
       button(type= 'button') Search
   .section 
     .available 
-      each car in entries
+      a(href='/vehicles') Available Vehicles
+      //- each car in entries
         .card
           //- img(src= car.img)
           img(src = 'images/car_1.jpg' alt = 'Retro One') 

@@ -1,4 +1,4 @@
-// const Mongoose = require('./db');
+const Mongoose = require('./db');
 const Vehicle = require('./vehicles');
 
 var fs = require('fs');
@@ -55,8 +55,17 @@ function initEntries () {
 
 initEntries();
 
-//modelTags = [...modelTags];
+const seedDB = async() => {
+  await Vehicle.deleteMany({});
+  await Vehicle.insertMany(entries);
+};
 
+seedDB().then(async() => {
+  await Mongoose.connection.close();
+  process.exit(0);
+});
+//modelTags = [...modelTags];
+/*
 module.exports = {
   entries,
   makeTags,
@@ -64,4 +73,4 @@ module.exports = {
   yearTags,
   typeTags,
   seatTags
-};
+};*/

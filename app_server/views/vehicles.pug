@@ -1,0 +1,17 @@
+extends layout 
+
+append head
+  link(rel='stylesheet', href='/stylesheets/vehicles.css')
+
+block content 
+  .card-deck
+    each car in data
+      .card
+        //- img(src= car.img)
+        img(src = 'images/car_1.jpg' alt = 'Retro One') 
+        //- https://commons.wikimedia.org/wiki/File:%C5%A0koda_Octavia_Combi_(1969).jpg#/media/File:%C5%A0koda_Octavia_Combi_(1969).jpg
+        .card_info
+          p #{car.year} #{car.make} #{car.model}
+          p Vehicle Information
+          p Seats and luggage 
+          p Style
