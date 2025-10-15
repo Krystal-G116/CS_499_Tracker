@@ -14,8 +14,8 @@ block content
       p Starting Zip - numbers only
       p Starting Date - bring up calendar
       p Vehicle Models 
-      //- ul 
-        each modelName in data
+      ul 
+        each modelName in data.tags
           label(for= modelName) #{modelName}
           input(type= 'checkbox', id= modelName)
       //- make, model, type, seats
@@ -23,7 +23,7 @@ block content
   .section 
     .available 
       a(href='/vehicles') Available Vehicles
-      //- each car in entries
+      each car in data.data
         .card
           //- img(src= car.img)
           img(src = 'images/car_1.jpg' alt = 'Retro One') 

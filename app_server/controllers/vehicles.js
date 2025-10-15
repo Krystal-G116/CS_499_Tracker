@@ -1,3 +1,5 @@
+//const Vehicle = require('../models/vehicle');
+
 const urlEndpoint = 'http://localhost:3000/api/vehicles';
 const options = {
     method: 'GET',
@@ -9,9 +11,11 @@ const vehicles = async function(req, res, next) {
     await fetch(urlEndpoint, options)
         .then((res) => res.json())
         .then((json) => {
+            
             res.render('vehicles', {
                 title: 'Available Vehicles',
-                data: json,
+                data: json.data,
+                tags: json.tags,
                 message
             });
         })
