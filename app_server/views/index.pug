@@ -22,7 +22,8 @@ block content
       button(type= 'button') Search
   .section 
     .available 
-      a(href='/vehicles') Available Vehicles
+      h3
+        a(href= '/vehicles') Available Vehicles
       each car in data.data
         .card
           //- img(src= car.img)

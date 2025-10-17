@@ -5,17 +5,17 @@
 }
 
 button {
-  background-color: green;
-  color: lightgrey;
+  background-color: rgb(2, 170, 2);
+  color: white;
   font-size: 16px;
-  border-radius: 2px;
+  border-radius: 10px;
   display: block;
   width: 100%;
   height: 50px;
 }
 
 button:hover {
-  background-color: lightgreen;
+  background-color: rgb(20, 197, 20);
   cursor: pointer;
 }
 
@@ -36,10 +36,20 @@ button:hover {
 }
 
 .available {
+  background-color: aliceblue;
   width: 30%;
   display: grid;
   grid-template-columns: auto auto;
   justify-content: space-around;
+}
+
+h3 {
+  grid-column: 1 / span 2;
+  text-align: center;
+}
+
+a {
+  text-decoration: none;
 }
 
 .card {
